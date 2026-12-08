@@ -12,6 +12,13 @@ const config = {
   organizationName: 'andiekobbietks',
   projectName: 'afj-docs',
 
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: { name: 'robots', content: 'noindex, nofollow, noarchive, nosnippet' },
+    },
+  ],
+
   onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
 
